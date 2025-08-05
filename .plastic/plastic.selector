@@ -1,0 +1,3 @@
+repository "Gameofthehistory/Gameofthehistory@18968314870148@cloud"
+  path "/"
+    smartbranch "/main"
